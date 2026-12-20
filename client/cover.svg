@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="448" viewBox="0 0 1000 448" role="img" aria-labelledby="title desc">
+<title id="title">ScreenDots. Скрыто для вашей безопасности</title><desc id="desc">Обложка в стиле рассекреченного досье. Чёрные полосы декоративные.</desc>
+<defs><pattern id="paper" width="1000" height="6" patternUnits="userSpaceOnUse"><path d="M0 5H1000" stroke="#241d12" opacity=".045"/></pattern></defs>
+<path fill="#d6d0c2" d="M0 0h1000v448H0z"/><path fill="#f3efe3" d="M34 25h932v398H34z"/><path fill="url(#paper)" d="M34 25h932v398H34z"/>
+<g fill="#191814" font-family="monospace" font-weight="bold" font-size="18" letter-spacing="2"><text x="78" y="68">SD / 001</text><text x="923" y="68" text-anchor="end">КЛИЕНТ + СЕРВЕР</text></g><path d="M78 86H923" stroke="#191814" stroke-width="2"/>
+<g transform="rotate(-6 174 135)"><path d="M78 111h195v41H78zM83 116h185v31H83z" fill="none" stroke="#931e29" stroke-width="2"/><text x="175" y="138" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="21" fill="#931e29">РАССЕКРЕЧЕНО</text></g>
+<text x="74" y="239" fill="#191814" font-family="system-ui,sans-serif" font-weight="850" font-size="94" letter-spacing="-8">ScreenDots<tspan fill="#931e29">.</tspan></text>
+<path d="M79 267L522 263L522 283L79 287Z M80 296L612 299L612 319L80 316Z M79 326L368 324L368 343L79 346Z" fill="#151514"/>
+<text x="77" y="394" fill="#191814" font-family="system-ui,sans-serif" font-weight="750" font-size="29">Скрыто для вашей безопасности</text>
+</svg>
